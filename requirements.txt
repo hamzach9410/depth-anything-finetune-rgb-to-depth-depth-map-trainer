@@ -1,0 +1,16 @@
+gradio
+numpy
+opencv-python
+Pillow
+matplotlib
+torch
+torchvision
+transformers
+datasets
+accelerate
+pycocotools
+timm
+tqdm
+requests
+tensorboard
+onnxruntime
